@@ -30,15 +30,17 @@
 <p>はじめに、口座の残高と、1回の取引で負けてよい割合（1% など）を入れます。上の口座の札を押すと口座の一覧が開き、鉛筆の印で、負けてよい額を額で決める・口座の通貨・1ロットの通貨量・金の1ロット・きざみ・最小のロット・レバレッジを直せます。業者が違えば口座を分けてください。</p>
 <h2>2. 計算する</h2>
 <p>ペア（最近の4つの札か［ほかのペア］）・買い／売り・入る値段・損切りの値段を入れると、答えにロットが出ます。損切りは［pips で］に切りかえて pips で打てます。利確の値段を入れると、利益と損の何倍かも出ます。決済の通貨が口座の通貨と違うペアでは、換算のレート（USD/JPY など）の欄が出ます。</p>
+<h2>今回だけ変える・手数料を入れる（iPhone・iPad）</h2>
+<p>入力欄の［今回の負けてよい額］で、［口座どおり］［半分］［自分で入れる］を選べます。口座の設定は変わりません。業者に取引の手数料がある場合は、口座の編集の［手数料］に1ロットの往復の額を口座の通貨で入れると、損と手数料の合計が負けてよい額に収まるロットになります。小数点が「,」の地域では、その打ち方のまま入れられます。</p>
 <h2>3. 残す</h2>
 <p>いちばん下の［この計画を残す］で記録に残ります。右上の記録の印から見返し、［計算に戻す］で同じ値段から直せます。</p>
 <h2>計算のしかた</h2>
-<p>ロット ＝ 負けてよい額 ÷（損切りまでの値幅 × 1ロットの通貨量 × 換算）を、口座のきざみで切り捨てます。換算は、決済の通貨が口座の通貨なら 1、ペアの元の通貨が口座の通貨なら 1 ÷ 入る値段、それ以外は入れたレートです。1pip は円が決済なら 0.01、ほかは 0.0001。証拠金 ＝ 通貨量 × 入る値段 × 換算 ÷ レバレッジ。手数料・スプレッド・スワップは入りません。</p>
+<p>ロット ＝ 負けてよい額 ÷（損切りまでの値幅 × 1ロットの通貨量 × 換算）を、口座のきざみで切り捨てます。換算は、決済の通貨が口座の通貨なら 1、ペアの元の通貨が口座の通貨なら 1 ÷ 入る値段、それ以外は入れたレートです。1pip は円が決済なら 0.01、ほかは 0.0001。証拠金 ＝ 通貨量 × 入る値段 × 換算 ÷ レバレッジ。口座に手数料を入れたとき（iPhone・iPad）は、1ロットの損に手数料を足してロットを出します。スプレッド・スワップは入りません。</p>
 <h2>よくあるご質問</h2>
 <h3>0 ロットになる</h3>
-<p>最小のロットでも、損が負けてよい額を超えるときです。答えに、そのときの損を出します。損切りを近くするか、入らないことも考えてください。</p>
+<p>最小のロットでも、損が負けてよい額を超えるときです。答えに、そのときの損を出します。入れた残高・値段・口座の設定（最小のロット・手数料）を確かめてください。</p>
 <h3>レートはどこで見る？</h3>
-<p>業者のアプリや画面で、いまの値を見て入れてください。まもりロットは通信をしないので、レートを取りに行きません。最後に入れた値は覚えます。</p>
+<p>業者のアプリや画面で、いまの値を見て入れてください。まもりロットは相場のサービスとつながらないので、レートを取りに行きません。最後に入れた値は覚えます。</p>
 <h3>機種変更のとき</h3>
 <p>iPhone・iPad は iCloud Drive の毎日の控えから戻せます。Android は控えのファイル（.mamorilot）を書き出して、新しい端末で読みこみます。</p>
 <h2>お問い合わせ</h2>
@@ -65,15 +67,17 @@
 <p>First, enter your balance and your risk per trade (like 1%). Tap the account card to open your accounts; the pencil edits risk by amount, account currency, units per lot, gold per lot, lot step, minimum lot and leverage. Keep a separate account for each broker.</p>
 <h2>2. Calculate</h2>
 <p>Choose a pair (recent chips or Other Pairs), Buy or Sell, and enter your entry and stop loss to see the lot size. Switch to In pips to enter the stop in pips. Add a take profit to see the profit and reward-to-risk. For pairs quoted in another currency than your account, a conversion rate field (like USD/JPY) appears.</p>
+<h2>One trade only, and commission (iPhone and iPad)</h2>
+<p>Under Risk this time, choose the account setting, half of it, or your own value; the account stays as it is. If your broker charges commission, enter the round-trip amount per lot, in the account currency, under Fees (Round-trip fee per lot) when editing the account. Loss plus commission then stays within your risk. If your region uses a decimal comma, you can type numbers that way.</p>
 <h2>3. Save</h2>
 <p>Tap Save This Plan at the bottom. Open Saved Plans (tray icon) to look back, and Back to Calculator to start again from the same prices.</p>
 <h2>How it calculates</h2>
-<p>Lots = risk ÷ (stop distance × units per lot × conversion), rounded down to your lot step. Conversion is 1 when the quote currency is your account currency, 1 ÷ entry price when the base currency is your account currency, and otherwise the rate you enter. One pip is 0.01 for yen-quoted pairs and 0.0001 for others. Margin = units × entry × conversion ÷ leverage. Fees, spreads and swaps are not included.</p>
+<p>Lots = risk ÷ (stop distance × units per lot × conversion), rounded down to your lot step. Conversion is 1 when the quote currency is your account currency, 1 ÷ entry price when the base currency is your account currency, and otherwise the rate you enter. One pip is 0.01 for yen-quoted pairs and 0.0001 for others. Margin = units × entry × conversion ÷ leverage. When a commission is entered on the account (iPhone and iPad), it is added to the loss per lot before the lot size is worked out. Spreads and swaps are not included.</p>
 <h2>FAQ</h2>
 <h3>The result is 0 lots</h3>
-<p>Even the minimum lot would lose more than your risk. The result shows that loss; consider a closer stop, or skipping the trade.</p>
+<p>Even the minimum lot would lose more than your risk. The result shows that loss. Check the balance, prices and account settings (minimum lot, commission) you entered.</p>
 <h3>Where do I get the rate?</h3>
-<p>Check the current rate in your broker's app and enter it. Lot Guard never goes online, so it doesn't fetch rates. Your last rate is remembered.</p>
+<p>Check the current rate in your broker's app and enter it. Lot Guard doesn't connect to any market data service, so it doesn't fetch rates. Your last rate is remembered.</p>
 <h3>Changing devices</h3>
 <p>On iPhone and iPad, restore from the daily iCloud Drive backups. On Android, export a backup file (.mamorilot) and import it on the new device.</p>
 <h2>Contact</h2>
